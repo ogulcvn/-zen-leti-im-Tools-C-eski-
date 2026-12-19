@@ -1,0 +1,13 @@
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim_Tools_CSharp.Form1.resources
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim_Tools_CSharp.Properties.Resources.resources
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\bin\Debug\OzenIletisim Tools CSharp.exe.config
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\bin\Debug\OzenIletisim Tools CSharp.exe
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\bin\Debug\OzenIletisim Tools CSharp.pdb
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.exe
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.pdb
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.csproj.CopyComplete
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim_Tools_CSharp.AnaSayfa.resources
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim Tools CSharp.csprojAssemblyReference.cache
+C:\Users\USER\source\repos\OzenIletisim Tools CSharp\obj\Debug\OzenIletisim_Tools_CSharp.musteritakip.resources
